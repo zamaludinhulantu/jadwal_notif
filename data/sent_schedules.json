@@ -6506,5 +6506,31 @@
       "Sri Ayu Ashari, S.SI.,M.Pd"
     ],
     "schedule_hash": "7223329de100f8119a03facdde6e3724614829646e01c9413518c574abf8816d"
+  },
+  "7a6866a1a5b981ae44f7c82ece930c3802892644d475bf675923b609949f970b": {
+    "table_index": 0,
+    "source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "canonical_source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "no": "1",
+    "mahasiswa": "Ahmad Bakari\n532420047",
+    "ujian": "proposal",
+    "tempat_dan_waktu": "Teknik Informatika 2\nHari Selasa, 08 Desember 2026\n10:00 - 11:30 WITA",
+    "dosen_penguji": "1).\nArif Dwinanto, S.SI., M.Pd\n2).\nHuzaima Mas'ud, S.Pd.,M.Pd.\n3).\n-\n4).\nSitti Suhada, S.Kom., MT., MCE\n5).\nSri Ayu Ashari, S.SI.,M.Pd",
+    "judul": "Pengembangan Media Pembelajaran\nBerbantuan Animation Video Maker Pada\nMateri  Jaringan Komputer Dan Internet\nDi Smk Negeri 1 Suwawa",
+    "raw_text": "1 | Ahmad Bakari 532420047 | proposal | Teknik Informatika 2 Hari Selasa, 08 Desember 2026 10:00 - 11:30 WITA | 1). Arif Dwinanto, S.SI., M.Pd 2). Huzaima Mas'ud, S.Pd.,M.Pd. 3). - 4). Sitti Suhada, S.Kom., MT., MCE 5). Sri Ayu Ashari, S.SI.,M.Pd | Pengembangan Media Pembelajaran Berbantuan Animation Video Maker Pada Materi Jaringan Komputer Dan Internet Di Smk Negeri 1 Suwawa",
+    "nama": "Ahmad Bakari",
+    "nim": "532420047",
+    "jenis_ujian": "proposal",
+    "tanggal_ujian": "Hari Selasa, 08 Desember 2026",
+    "jam_ujian": "10:00 - 11:30 WITA",
+    "tempat_ruangan": "Teknik Informatika 2",
+    "penguji_pembimbing": [
+      "Arif Dwinanto, S.SI., M.Pd",
+      "Huzaima Mas'ud, S.Pd.,M.Pd.",
+      "-",
+      "Sitti Suhada, S.Kom., MT., MCE",
+      "Sri Ayu Ashari, S.SI.,M.Pd"
+    ],
+    "schedule_hash": "7a6866a1a5b981ae44f7c82ece930c3802892644d475bf675923b609949f970b"
   }
 }

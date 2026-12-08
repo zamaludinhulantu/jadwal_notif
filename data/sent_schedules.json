@@ -6532,5 +6532,57 @@
       "Sri Ayu Ashari, S.SI.,M.Pd"
     ],
     "schedule_hash": "7a6866a1a5b981ae44f7c82ece930c3802892644d475bf675923b609949f970b"
+  },
+  "0f93270b8def7b886c376b45076b64f97bde53067a7bef60e42d654c96826829": {
+    "table_index": 0,
+    "source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "canonical_source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "no": "2",
+    "mahasiswa": "Voni Sulistia Kasiru\n532422023",
+    "ujian": "sidang skripsi",
+    "tempat_dan_waktu": "Ruang Sidang\nHari Jumat, 11 Desember 2026\n08:00 - 10:00 WITA",
+    "dosen_penguji": "1).\nLillyan Hadjaratie, S.Kom., M.Si\n2).\nBait Syaiful Rijal, S.Pd.,M.Pd\n3).\n-\n4).\nDr. Abd. Aziz Bouty, S.Kom., M.Kom\n5).\nHaeriani H., S.Pd., M.Pd",
+    "judul": "Penerapan Model Pembelajaran Team Games\nTournament Berbantuan Quizizz Terhadap\nPeningkatan Minat Belajar Siswa Pada\nMateri Literasi Digital",
+    "raw_text": "2 | Voni Sulistia Kasiru 532422023 | sidang skripsi | Ruang Sidang Hari Jumat, 11 Desember 2026 08:00 - 10:00 WITA | 1). Lillyan Hadjaratie, S.Kom., M.Si 2). Bait Syaiful Rijal, S.Pd.,M.Pd 3). - 4). Dr. Abd. Aziz Bouty, S.Kom., M.Kom 5). Haeriani H., S.Pd., M.Pd | Penerapan Model Pembelajaran Team Games Tournament Berbantuan Quizizz Terhadap Peningkatan Minat Belajar Siswa Pada Materi Literasi Digital",
+    "nama": "Voni Sulistia Kasiru",
+    "nim": "532422023",
+    "jenis_ujian": "sidang skripsi",
+    "tanggal_ujian": "Hari Jumat, 11 Desember 2026",
+    "jam_ujian": "08:00 - 10:00 WITA",
+    "tempat_ruangan": "Ruang Sidang",
+    "penguji_pembimbing": [
+      "Lillyan Hadjaratie, S.Kom., M.Si",
+      "Bait Syaiful Rijal, S.Pd.,M.Pd",
+      "-",
+      "Dr. Abd. Aziz Bouty, S.Kom., M.Kom",
+      "Haeriani H., S.Pd., M.Pd"
+    ],
+    "schedule_hash": "0f93270b8def7b886c376b45076b64f97bde53067a7bef60e42d654c96826829"
+  },
+  "60f1fcc51ae938981723d6ae3f2a5ec4fdb71b62e3f9a05460d4d02bd8b34bea": {
+    "table_index": 0,
+    "source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "canonical_source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "no": "3",
+    "mahasiswa": "Pitya Abdjul\n532422020",
+    "ujian": "sidang skripsi",
+    "tempat_dan_waktu": "Ruang Sidang\nHari Jumat, 11 Desember 2026\n10:00 - 11:30 WITA",
+    "dosen_penguji": "1).\nLillyan Hadjaratie, S.Kom., M.Si\n2).\nIhsanulfu'ad Suwandi, S.Pd., M.Pd\n3).\n-\n4).\nDr. Abd. Aziz Bouty, S.Kom., M.Kom\n5).\nMuthia, S.SI., M.Pd",
+    "judul": "Penerapan Project Based-Experiential\nLearning Melalui Pembuatan Video\nEdukatif Untuk Meningkatkan Pemahaman\nKonseptual Siswa Pada Materi Dampak\nSosial Informatika",
+    "raw_text": "3 | Pitya Abdjul 532422020 | sidang skripsi | Ruang Sidang Hari Jumat, 11 Desember 2026 10:00 - 11:30 WITA | 1). Lillyan Hadjaratie, S.Kom., M.Si 2). Ihsanulfu'ad Suwandi, S.Pd., M.Pd 3). - 4). Dr. Abd. Aziz Bouty, S.Kom., M.Kom 5). Muthia, S.SI., M.Pd | Penerapan Project Based-Experiential Learning Melalui Pembuatan Video Edukatif Untuk Meningkatkan Pemahaman Konseptual Siswa Pada Materi Dampak Sosial Informatika",
+    "nama": "Pitya Abdjul",
+    "nim": "532422020",
+    "jenis_ujian": "sidang skripsi",
+    "tanggal_ujian": "Hari Jumat, 11 Desember 2026",
+    "jam_ujian": "10:00 - 11:30 WITA",
+    "tempat_ruangan": "Ruang Sidang",
+    "penguji_pembimbing": [
+      "Lillyan Hadjaratie, S.Kom., M.Si",
+      "Ihsanulfu'ad Suwandi, S.Pd., M.Pd",
+      "-",
+      "Dr. Abd. Aziz Bouty, S.Kom., M.Kom",
+      "Muthia, S.SI., M.Pd"
+    ],
+    "schedule_hash": "60f1fcc51ae938981723d6ae3f2a5ec4fdb71b62e3f9a05460d4d02bd8b34bea"
   }
 }

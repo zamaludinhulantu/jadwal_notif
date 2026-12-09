@@ -6584,5 +6584,31 @@
       "Muthia, S.SI., M.Pd"
     ],
     "schedule_hash": "60f1fcc51ae938981723d6ae3f2a5ec4fdb71b62e3f9a05460d4d02bd8b34bea"
+  },
+  "5f46b50e4aac865bce74a02799dcd15bce69bb91311095cc50bf465bb583bf3e": {
+    "table_index": 0,
+    "source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "canonical_source_url": "https://siskp.informatika.ft.ung.ac.id/masuk/jadwal/2026-12",
+    "no": "4",
+    "mahasiswa": "Rizal Y. Ahasa\n532419018",
+    "ujian": "sidang skripsi",
+    "tempat_dan_waktu": "Ruang Sidang\nHari Jumat, 11 Desember 2026\n13:00 - 15:00 WITA",
+    "dosen_penguji": "1).\nNikmasari Pakaya, S.Kom., M.T., MCE\n2).\nArif Dwinanto, S.SI., M.Pd\n3).\n-\n4).\nDr. Arip Mulyanto, M.Kom, MCE\n5).\nHuzaima Mas'ud, S.Pd.,M.Pd.",
+    "judul": "Pengembangan Aplikasi Perpustakaan\nDigital Berbasis Mata Pelajaran Sebagai\nSumber Belajar Siswa Di Smk Negeri 2\nLimboto",
+    "raw_text": "4 | Rizal Y. Ahasa 532419018 | sidang skripsi | Ruang Sidang Hari Jumat, 11 Desember 2026 13:00 - 15:00 WITA | 1). Nikmasari Pakaya, S.Kom., M.T., MCE 2). Arif Dwinanto, S.SI., M.Pd 3). - 4). Dr. Arip Mulyanto, M.Kom, MCE 5). Huzaima Mas'ud, S.Pd.,M.Pd. | Pengembangan Aplikasi Perpustakaan Digital Berbasis Mata Pelajaran Sebagai Sumber Belajar Siswa Di Smk Negeri 2 Limboto",
+    "nama": "Rizal Y. Ahasa",
+    "nim": "532419018",
+    "jenis_ujian": "sidang skripsi",
+    "tanggal_ujian": "Hari Jumat, 11 Desember 2026",
+    "jam_ujian": "13:00 - 15:00 WITA",
+    "tempat_ruangan": "Ruang Sidang",
+    "penguji_pembimbing": [
+      "Nikmasari Pakaya, S.Kom., M.T., MCE",
+      "Arif Dwinanto, S.SI., M.Pd",
+      "-",
+      "Dr. Arip Mulyanto, M.Kom, MCE",
+      "Huzaima Mas'ud, S.Pd.,M.Pd."
+    ],
+    "schedule_hash": "5f46b50e4aac865bce74a02799dcd15bce69bb91311095cc50bf465bb583bf3e"
   }
 }
